@@ -19,31 +19,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    slug: 'bus-ease',
-    name: 'BusEase',
-    tagline: 'Intercity bus tickets in Kenya, booked by tap or by voice.',
-    summary:
-      'A booking app that takes a traveller from search to a printable ticket, with an admin area for staff to run trips, routes and bookings.',
-    highlights: [
-      'Seat map drawn from each operator’s own bus layout',
-      'M-Pesa STK push payments with a timed seat hold',
-      'Voice assistant that can search, pick seats and start payment',
-      'Role-based admin area, with secrets kept in edge functions',
-    ],
-    stack: ['Angular', 'TypeScript', 'Supabase', 'PostgreSQL', 'M-Pesa', 'Vitest'],
-    repo: 'https://github.com/AtutiMichelle/Bus-Ease',
-    flow: {
-      title: 'Booking flow',
-      steps: [
-        { label: 'Search', note: 'Route and date' },
-        { label: 'Pick seats', note: 'Live seat map' },
-        { label: 'Hold', note: 'Countdown timer' },
-        { label: 'Pay', note: 'M-Pesa STK push' },
-        { label: 'Ticket', note: 'Printable' },
-      ],
-    },
-  },
-  {
     slug: 'flameguard',
     name: 'FlameGuard',
     tagline: 'Fire detection that pairs ESP32 sensors with a trained model.',

@@ -9,9 +9,9 @@ export const profile = {
   photo: 'images/me.jpg',
   headline: 'I build software for everyday problems.',
   intro:
-    'Full stack developer working across Angular, Laravel, Python and IoT. From bus tickets to fire alerts.',
+    'Full stack developer working across Angular, Laravel, Python and IoT. From fire alerts to school equipment loans.',
   about: [
-    'I like owning a feature from end to end, from the database table to the button someone taps. Most of my projects start with a real process that feels slower than it should, like booking a bus seat or tracking who borrowed which projector.',
+    'I like owning a feature from end to end, from the database table to the button someone taps. Most of my projects start with a real process that feels slower than it should, like spotting a fire early or tracking who borrowed which projector.',
     'That has taken me through Angular and Supabase, Laravel dashboards, Python models and ESP32 sensors. I care about clear flows, sensible security and code the next person can read.',
   ],
   skills: [
