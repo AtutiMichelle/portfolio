@@ -140,6 +140,21 @@ h3 {
   margin-top: clamp(1.25rem, 3vw, 2rem);
 }
 
+/* A lone tile spans the row, flow beside the text */
+.pair:has(> .tile:only-child) {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 821px) {
+  .tile:only-child {
+    flex-direction: row;
+  }
+
+  .tile:only-child > * {
+    flex: 1;
+  }
+}
+
 .tile {
   display: flex;
   flex-direction: column;
